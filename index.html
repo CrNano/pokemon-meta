@@ -19,10 +19,31 @@
 <main class="wrap">
   <section>
     <div class="section-head">
-      <h2>Equipos del meta</h2>
-      <p class="hint">Armados con los Pokémon que más se usan juntos. "Copiar" da el texto para importar en Showdown.</p>
+      <h2 id="teams-title">Equipos</h2>
+      <p class="hint" id="teams-hint"></p>
     </div>
+    <div class="filters" id="filters">
+      <input id="team-search" type="search" placeholder="Filtrar por Pokémon (ej. Sneasler, Heatran)" aria-label="Filtrar equipos por Pokémon">
+      <select id="team-source" aria-label="Fuente"></select>
+      <select id="team-sort" aria-label="Orden">
+        <option value="featured">Destacados</option>
+        <option value="recent">Más recientes</option>
+        <option value="big">Torneos más grandes</option>
+        <option value="record">Mejor récord</option>
+      </select>
+    </div>
+    <div class="chips" id="archetypes"></div>
+    <p class="count" id="team-count"></p>
     <div id="teams" class="teams"></div>
+    <button id="more" class="more" hidden>Ver más equipos</button>
+  </section>
+
+  <section id="cores-section" hidden>
+    <div class="section-head">
+      <h2>Núcleos más comunes</h2>
+      <p class="hint">Grupos de Pokémon que aparecen juntos en más equipos.</p>
+    </div>
+    <div id="cores" class="cores"></div>
   </section>
 
   <section>
@@ -36,7 +57,8 @@
 
 <footer class="wrap foot" id="foot"></footer>
 
-<script src="data/meta.js"></script>
+<script src="data/live.js"></script>
+<script src="data/smogon.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
