@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta Pokémon — equipos y uso</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Meta Pokémon</h1>
+    <p class="sub" id="sub">Cargando…</p>
+  </div>
+</header>
+
+<nav class="wrap tabs" id="tabs" aria-label="Formatos"></nav>
+
+<main class="wrap">
+  <section>
+    <div class="section-head">
+      <h2>Equipos del meta</h2>
+      <p class="hint">Armados con los Pokémon que más se usan juntos. "Copiar" da el texto para importar en Showdown.</p>
+    </div>
+    <div id="teams" class="teams"></div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Uso</h2>
+      <input id="search" type="search" placeholder="Buscar Pokémon…" aria-label="Buscar Pokémon">
+    </div>
+    <div id="usage" class="usage"></div>
+  </section>
+</main>
+
+<footer class="wrap foot" id="foot"></footer>
+
+<script src="data/meta.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
